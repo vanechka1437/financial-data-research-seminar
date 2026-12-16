@@ -22,7 +22,7 @@
 |:---:|---|---|:---:|
 | 01 | Financial Arbitrage | [*Limits to Arbitrage in Electricity Markets: A Case Study of MISO*](seminar-work/arbitrage-in-the-electricity-markets/) | ✅ Completed |
 | 02 | High-Frequency Trading (HFT) | [*MacroHFT: Memory Augmented Context-aware Reinforcement Learning On High Frequency Trading*](seminar-work/HRL-for-MFT-crypto-strategies/) | ✅ Completed |
-| 03 | Stohastic models | [*How Does the Volatility of Volatility Depend on Volatility?*]() | ✅ Completed |
+| 03 | Stohastic models | [*How Does the Volatility of Volatility Depend on Volatility?*](seminar-work/volatility-of-volatility/) | ✅ Completed |
 | Final | — | To be announced | ⏳ Planned |
 
 
